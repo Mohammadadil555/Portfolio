@@ -1,0 +1,107 @@
+/* =============================================
+   Adil Ansari Portfolio - Custom CSS
+   ============================================= */
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Navigation */
+.nav-link:hover {
+    color: #667eea;
+}
+
+/* Project Cards */
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Skill Bar */
+.skill-bar {
+    transition: width 1.5s ease-in-out;
+}
+
+/* ── Lightbox Overlay ── */
+#lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.88);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#lightbox.active {
+    display: flex;
+}
+
+#lightbox img {
+    max-width: 90vw;
+    max-height: 78vh;
+    border-radius: 8px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Lightbox Close Button */
+.lb-close {
+    position: absolute;
+    top: -2.2rem;
+    right: 0;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* Lightbox Navigation Buttons */
+.lb-nav-btn {
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lb-nav-btn:hover {
+    background: rgba(255, 255, 255, 0.30);
+}
+
+/* Photo Badge on Thumbnail */
+.photo-badge {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(0, 0, 0, 0.60);
+    color: #fff;
+    font-size: 11px;
+    padding: 3px 9px;
+    border-radius: 20px;
+    pointer-events: none;
+}
+
+/* Thumbnail Wrapper */
+.thumb-wrap {
+    position: relative;
+    cursor: pointer;
+}
+
+.thumb-wrap img {
+    transition: transform 0.3s;
+}
+
+.thumb-wrap:hover img {
+    transform: scale(1.05);
+}
